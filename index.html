@@ -169,14 +169,14 @@
     width: 36px; height: 14px; border-bottom: 3px solid #222; border-radius: 0 0 50% 50%;
   }
   .snowman-scarf {
-    position: absolute; bottom: 148px; left: 50%; transform: translateX(-50%);
-    width: 108px; height: 18px; background: #e63946; border-radius: 6px;
+    position: absolute; bottom: 176px; left: 50%; transform: translateX(-50%);
+    width: 104px; height: 16px; background: #e63946; border-radius: 6px;
     box-shadow: 0 2px 6px rgba(0,0,0,0.3);
     z-index: 5;
   }
   .snowman-scarf::after {
-    content: ''; position: absolute; top: 10px; right: 6px;
-    width: 14px; height: 34px; background: #e63946; border-radius: 4px;
+    content: ''; position: absolute; top: 8px; right: 6px;
+    width: 13px; height: 30px; background: #e63946; border-radius: 4px;
     transform: rotate(6deg);
     box-shadow: 0 2px 6px rgba(0,0,0,0.3);
   }
@@ -611,39 +611,46 @@
   .share-btn.vk:hover { background: #4a76a8; color: #fff; box-shadow: 0 0 20px #4a76a8; }
 
   @media (max-width: 600px) {
-    .panda { width: 130px; height: 145px; }
-    .panda-head { width: 106px; height: 94px; }
-    .panda-body { width: 94px; height: 72px; }
-    .panda-ear { width: 34px; height: 34px; top: -8px; }
-    .panda-eye-patch { width: 31px; height: 36px; top: 27px; }
-    .panda-eye-patch.left { left: 18px; }
-    .panda-eye-patch.right { right: 18px; }
-    .panda-eye { width: 12px; height: 12px; top: 39px; }
-    .panda-eye.left { left: 27px; }
-    .panda-eye.right { right: 27px; }
-    .panda-nose { width: 16px; height: 12px; top: 58px; }
-    .panda-mouth { top: 70px; width: 24px; height: 12px; }
-    .panda-blush { top: 60px; width: 16px; height: 10px; }
-    .panda-blush.left { left: 14px; }
-    .panda-blush.right { right: 14px; }
-    .panda-paw { width: 28px; height: 20px; }
-    .panda-wave { top: 46px; right: -10px; width: 28px; height: 28px; }
-    .santa-hat { width: 58px; height: 40px; top: -18px; }
-    .santa-hat-body { border-left-width: 26px; border-right-width: 26px; border-bottom-width: 36px; }
-    .santa-hat-brim { width: 56px; height: 10px; }
-    .santa-hat-pom { width: 11px; height: 11px; }
+    /* ПАНДА — увеличена, без чёрных кругов */
+    .panda { width: 150px; height: 165px; }
+    .panda-head { width: 124px; height: 109px; }
+    .panda-body { width: 109px; height: 83px; }
+    .panda-ear { width: 38px; height: 38px; top: -9px; }
+    .panda-eye-patch { width: 36px; height: 42px; top: 32px; }
+    .panda-eye-patch.left { left: 21px; }
+    .panda-eye-patch.right { right: 21px; }
+    .panda-eye { width: 14px; height: 14px; top: 45px; }
+    .panda-eye.left { left: 31px; }
+    .panda-eye.right { right: 31px; }
+    .panda-eye::after { width: 7px; height: 7px; top: 3px; left: 3px; }
+    .panda-nose { width: 18px; height: 14px; top: 68px; }
+    .panda-mouth { top: 82px; width: 28px; height: 13px; }
+    .panda-blush { top: 70px; width: 18px; height: 11px; }
+    .panda-blush.left { left: 16px; }
+    .panda-blush.right { right: 16px; }
+    .panda-paw { width: 32px; height: 23px; }
+    .panda-wave { top: 53px; right: -12px; width: 32px; height: 32px; }
+    .panda-body::before,
+    .panda-body::after { display: none; }
+    .santa-hat { width: 68px; height: 45px; top: -20px; }
+    .santa-hat-body { border-left-width: 30px; border-right-width: 30px; border-bottom-width: 42px; }
+    .santa-hat-brim { width: 65px; height: 11px; }
+    .santa-hat-pom { width: 13px; height: 13px; }
     .speech-bubble { max-width: 180px; font-size: 0.78rem; padding: 8px 12px; }
     .panda-wrapper { bottom: 8px; right: 8px; }
 
+    /* ПАША — клюв на месте */
     .parrot-scene { width: 120px; height: 150px; }
     .parrot { width: 58px; height: 84px; margin-bottom: 16px; }
     .parrot-body { width: 40px; height: 52px; }
     .parrot-body::after { width: 27px; height: 34px; top: 12px; }
     .parrot-head { width: 36px; height: 36px; }
-    .parrot-eye { width: 9px; height: 9px; top: 13px; }
+    .parrot-eye { width: 9px; height: 9px; top: 12px; }
     .parrot-eye.left { left: 8px; }
     .parrot-eye.right { right: 8px; }
-    .parrot-beak { top: 19px; border-left-width: 6px; border-right-width: 6px; border-top-width: 11px; }
+    .parrot-eye::after { width: 5px; height: 5px; top: 2px; left: 2px; }
+    .parrot-beak { top: 17px; border-left-width: 6px; border-right-width: 6px; border-top-width: 11px; }
+    .parrot-beak::after { top: -10px; left: -3px; border-left-width: 3px; border-right-width: 3px; border-top-width: 7px; }
     .parrot-crest { width: 12px; height: 15px; top: -7px; }
     .parrot-wing { width: 16px; height: 28px; top: 34px; }
     .parrot-tail { height: 22px; bottom: -15px; width: 7px; }
@@ -659,27 +666,26 @@
     .parrot-speech { max-width: 140px; font-size: 0.7rem; padding: 7px 10px; }
     .parrot-wrapper { bottom: 8px; left: 8px; }
 
-    .cat-wrapper {
-      bottom: auto; top: 95px; left: 12px;
-    }
-    .cat { width: 62px; height: 55px; }
-    .cat-body { width: 56px; height: 34px; }
-    .cat-head { width: 39px; height: 35px; bottom: 24px; }
-    .cat-ear { bottom: 52px; border-left-width: 7px; border-right-width: 7px; border-bottom-width: 13px; }
-    .cat-ear.left { left: 7px; }
-    .cat-ear.right { right: 7px; }
-    .cat-eye { width: 7px; height: 7px; bottom: 14px; }
-    .cat-eye.left { left: 10px; }
-    .cat-eye.right { right: 10px; }
+    /* КУЗЯ — переехал наверх, хвост на месте */
+    .cat-wrapper { bottom: auto; top: 95px; left: 12px; }
+    .cat { width: 70px; height: 62px; }
+    .cat-body { width: 62px; height: 38px; }
+    .cat-head { width: 44px; height: 39px; bottom: 27px; }
+    .cat-ear { bottom
+    .cat-ear { bottom: 58px; border-left-width: 8px; border-right-width: 8px; border-bottom-width: 14px; }
+    .cat-ear.left { left: 8px; }
+    .cat-ear.right { right: 8px; }
+    .cat-eye { width: 8px; height: 8px; bottom: 15px; }
+    .cat-eye.left { left: 11px; }
+    .cat-eye.right { right: 11px; }
     .cat-eye::after { width: 3px; height: 3px; }
-    .cat-nose { width: 6px; height: 4px; bottom: 8px; }
-    .cat-whisker { width: 15px; bottom: 9px; }
-    .cat-whisker.left1 { left: -5px; }
-    .cat-whisker.left2 { left: -5px; bottom:
-    .cat-whisker.left2 { left: -5px; bottom: 6px; }
-    .cat-whisker.right1 { right: -5px; }
-    .cat-whisker.right2 { right: -5px; bottom: 6px; }
-    .cat-tail { width: 9px; height: 28px; right: -15px; bottom: 3px; }
+    .cat-nose { width: 6px; height: 5px; bottom: 9px; }
+    .cat-whisker { width: 16px; bottom: 10px; }
+    .cat-whisker.left1 { left: -6px; }
+    .cat-whisker.left2 { left: -6px; bottom: 7px; }
+    .cat-whisker.right1 { right: -6px; }
+    .cat-whisker.right2 { right: -6px; bottom: 7px; }
+    .cat-tail { width: 10px; height: 30px; right: -17px; bottom: 3px; }
     .cat-speech { max-width: 130px; font-size: 0.7rem; padding: 7px 10px; margin-bottom: 4px; }
 
     .moon { width: 56px; height: 56px; top: 24px; right: 24px; }
@@ -697,6 +703,7 @@
 <body>
   <div class="stars" id="stars"></div>
   <div class="moon"></div>
+
   <div class="santa">
     <svg class="santa-svg" viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg">
       <g fill="#0a0a0a" opacity="0.9">
@@ -891,7 +898,6 @@
     </div>
   </div>
 <script>
-  // ===== ЗВЁЗДЫ =====
   const starsEl = document.getElementById('stars');
   for (let i = 0; i < 120; i++) {
     const s = document.createElement('div');
@@ -903,7 +909,6 @@
     starsEl.appendChild(s);
   }
 
-  // ===== ПАДАЮЩИЕ ЗВЁЗДЫ =====
   function shootingStar() {
     const star = document.createElement('div');
     star.className = 'shooting-star';
@@ -915,7 +920,6 @@
   setInterval(shootingStar, 17000);
   setTimeout(shootingStar, 3000);
 
-  // ===== СНЕЖИНКИ =====
   const snowflakes = ['❄', '❅', '❆', '✻', '✦'];
   function createSnowflake() {
     const snow = document.createElement('div');
@@ -940,7 +944,6 @@
   setInterval(createSnowflake, 220);
   for (let i = 0; i < 25; i++) setTimeout(createSnowflake, i * 100);
 
-  // ===== КОНФЕТТИ =====
   function launchConfetti() {
     const canvas = document.createElement('canvas');
     canvas.style.position = 'fixed';
@@ -982,7 +985,6 @@
     animate();
   }
 
-  // ===== ЗВУК КЛИКА =====
   let audioCtx = null;
   function clickDing() {
     try {
@@ -999,7 +1001,6 @@
     } catch (e) {}
   }
 
-  // ===== ОЗВУЧКА С ОЧЕРЕДЬЮ =====
   let speechQueue = [];
   let isSpeaking = false;
   function say(text, pitch = 1.2, rate = 1, onEnd = null) {
@@ -1027,7 +1028,6 @@
     speechSynthesis.speak(utter);
   }
 
-  // ===== СЧЁТЧИК КЛИКОВ =====
   let clickCount = 0;
   const clickCounterEl = document.getElementById('clickCounter');
   function bumpClick() {
@@ -1041,7 +1041,6 @@
     }
   });
 
-  // ===== СМЕНА ФОНА =====
   const bgClasses = ['bg1','bg2','bg3','bg4','bg5'];
   let bgIndex = 0;
   document.body.classList.add('bg1');
@@ -1051,7 +1050,6 @@
     document.body.classList.add(bgClasses[bgIndex]);
   }, 30000);
 
-  // ===== ОБРАТНЫЙ ОТСЧЁТ =====
   function updateCountdown() {
     const now = new Date();
     let nextNY = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
@@ -1071,7 +1069,6 @@
   updateCountdown();
   setInterval(updateCountdown, 1000);
 
-  // ===== КАЛЕНДАРЬ =====
   const calWishes = [
     "Счастья в новом году!", "Пусть мечты сбываются!", "Здоровья и удачи!",
     "Ярких моментов!", "Тёплых встреч!", "Волшебства каждый день!",
@@ -1099,7 +1096,6 @@
     calendarEl.appendChild(cell);
   }
 
-  // ===== ЖЕЛАНИЯ =====
   function addWish() {
     const input = document.getElementById('wishInput');
     const val = input.value.trim();
@@ -1116,7 +1112,6 @@
     if (e.key === 'Enter') addWish();
   });
 
-  // ===== СНЕГОВИК =====
   function snowmanTalk() {
     const phrases = [
       "Снеговик говорит: С Новым Годом! ⛄",
@@ -1129,7 +1124,6 @@
     launchConfetti();
   }
 
-  // ===== ПАНДА =====
   const phrases = [
     "С Новым Годом, бро! 🎄 Пусть всё будет чётко!",
     "Поздравляю всех, кто зашёл! 🐼✨",
@@ -1154,7 +1148,6 @@
     setTimeout(() => pandaEl.classList.remove('dance'), 1800);
   }
 
-  // ===== ПОЗДРАВЛЕНИЯ ОТ КИРЫ =====
   const girlPhrases = {
     'бабушка': "Дорогая бабушка! С Новым Годом! Желаю тебе крепкого здоровья, тепла и чтобы внуки тебя только радовали! 🎄❤️",
     'мама': "Милая мама! С Новым Годом! Ты самая лучшая на свете! Пусть каждый день будет счастливым! 💐✨",
@@ -1185,7 +1178,6 @@
     setTimeout(() => pandaEl.classList.remove('dance'), 1800);
   }
 
-  // ===== ПОПУГАЙ ПАША =====
   const parrotPhrases = [
     "Паша говорит: Кря! С Новым Годом! 🦜",
     "Паша говорит: Спасибо, Кира! 🎉",
@@ -1208,7 +1200,6 @@
     setTimeout(() => parrotEl.classList.remove('fly'), 2500);
   }
 
-  // ===== КОТ КУЗЯ =====
   const catPhrases = [
     "Кузя говорит: Мяу! С Новым Годом! 🐱",
     "Кузя говорит: Мур-мур! Пусть будет тепло!",
@@ -1228,7 +1219,6 @@
     catTimeout = setTimeout(() => catBubble.classList.remove('show'), 4000);
   }
 
-  // ===== ШАРИНГ =====
   function shareTG() {
     const url = encodeURIComponent(window.location.href);
     const text = encodeURIComponent("С Новым Годом! 🎄 Загляни на мою страницу!");
@@ -1240,7 +1230,6 @@
     window.open(`https://vk.com/share.php?url=${url}&title=${title}`, '_blank');
   }
 
-  // ===== МУЗЫКА (синтез "В лесу родилась ёлочка") =====
   let musicStarted = false;
   function startMusic() {
     if (musicStarted) return;
@@ -1273,7 +1262,6 @@
   }
   document.addEventListener('click', startMusic, { once: true });
 
-  // ===== ПРИВЕТСТВИЕ ЧЕРЕЗ 2 СЕКУНДЫ =====
   setTimeout(pandaTalk, 2000);
 </script>
 </body>
