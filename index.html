@@ -611,23 +611,90 @@
   .share-btn.vk:hover { background: #4a76a8; color: #fff; box-shadow: 0 0 20px #4a76a8; }
 
   @media (max-width: 600px) {
-    .panda { width: 160px; height: 180px; }
-    .panda-head { width: 130px; height: 116px; }
-    .panda-body { width: 116px; height: 88px; }
-    .parrot-scene { width: 150px; height: 180px; }
-    .parrot { width: 70px; height: 100px; margin-bottom: 18px; }
-    .cat { width: 70px; height: 62px; }
-    .cat-wrapper { left: 170px; bottom: 15px; }
-    .moon { width: 60px; height: 60px; top: 30px; right: 30px; }
-    .santa { width: 180px; height: 50px; }
+    .panda { width: 130px; height: 145px; }
+    .panda-head { width: 106px; height: 94px; }
+    .panda-body { width: 94px; height: 72px; }
+    .panda-ear { width: 34px; height: 34px; top: -8px; }
+    .panda-eye-patch { width: 31px; height: 36px; top: 27px; }
+    .panda-eye-patch.left { left: 18px; }
+    .panda-eye-patch.right { right: 18px; }
+    .panda-eye { width: 12px; height: 12px; top: 39px; }
+    .panda-eye.left { left: 27px; }
+    .panda-eye.right { right: 27px; }
+    .panda-nose { width: 16px; height: 12px; top: 58px; }
+    .panda-mouth { top: 70px; width: 24px; height: 12px; }
+    .panda-blush { top: 60px; width: 16px; height: 10px; }
+    .panda-blush.left { left: 14px; }
+    .panda-blush.right { right: 14px; }
+    .panda-paw { width: 28px; height: 20px; }
+    .panda-wave { top: 46px; right: -10px; width: 28px; height: 28px; }
+    .santa-hat { width: 58px; height: 40px; top: -18px; }
+    .santa-hat-body { border-left-width: 26px; border-right-width: 26px; border-bottom-width: 36px; }
+    .santa-hat-brim { width: 56px; height: 10px; }
+    .santa-hat-pom { width: 11px; height: 11px; }
+    .speech-bubble { max-width: 180px; font-size: 0.78rem; padding: 8px 12px; }
+    .panda-wrapper { bottom: 8px; right: 8px; }
+
+    .parrot-scene { width: 120px; height: 150px; }
+    .parrot { width: 58px; height: 84px; margin-bottom: 16px; }
+    .parrot-body { width: 40px; height: 52px; }
+    .parrot-body::after { width: 27px; height: 34px; top: 12px; }
+    .parrot-head { width: 36px; height: 36px; }
+    .parrot-eye { width: 9px; height: 9px; top: 13px; }
+    .parrot-eye.left { left: 8px; }
+    .parrot-eye.right { right: 8px; }
+    .parrot-beak { top: 19px; border-left-width: 6px; border-right-width: 6px; border-top-width: 11px; }
+    .parrot-crest { width: 12px; height: 15px; top: -7px; }
+    .parrot-wing { width: 16px; height: 28px; top: 34px; }
+    .parrot-tail { height: 22px; bottom: -15px; width: 7px; }
+    .parrot-feet { width: 24px; height: 8px; bottom: 4px; }
+    .parrot-feet::before, .parrot-feet::after { width: 10px; height: 8px; }
+    .parrot-scarf { bottom: 20px; width: 42px; height: 10px; }
+    .parrot-scarf::after { width: 7px; height: 18px; top: 4px; right: -6px; }
+    .branch { width: 140px; height: 10px; bottom: 14px; left: -6px; }
+    .branch-snow { width: 134px; height: 7px; bottom: 20px; }
+    .rowan { width: 42px; height: 50px; bottom: 28px; right: -6px; }
+    .rowan-stem { height: 42px; width: 3px; }
+    .rowan-berry { width: 7px; height: 7px; }
+    .parrot-speech { max-width: 140px; font-size: 0.7rem; padding: 7px 10px; }
+    .parrot-wrapper { bottom: 8px; left: 8px; }
+
+    .cat-wrapper {
+      bottom: auto; top: 95px; left: 12px;
+    }
+    .cat { width: 62px; height: 55px; }
+    .cat-body { width: 56px; height: 34px; }
+    .cat-head { width: 39px; height: 35px; bottom: 24px; }
+    .cat-ear { bottom: 52px; border-left-width: 7px; border-right-width: 7px; border-bottom-width: 13px; }
+    .cat-ear.left { left: 7px; }
+    .cat-ear.right { right: 7px; }
+    .cat-eye { width: 7px; height: 7px; bottom: 14px; }
+    .cat-eye.left { left: 10px; }
+    .cat-eye.right { right: 10px; }
+    .cat-eye::after { width: 3px; height: 3px; }
+    .cat-nose { width: 6px; height: 4px; bottom: 8px; }
+    .cat-whisker { width: 15px; bottom: 9px; }
+    .cat-whisker.left1 { left: -5px; }
+    .cat-whisker.left2 { left: -5px; bottom:
+    .cat-whisker.left2 { left: -5px; bottom: 6px; }
+    .cat-whisker.right1 { right: -5px; }
+    .cat-whisker.right2 { right: -5px; bottom: 6px; }
+    .cat-tail { width: 9px; height: 28px; right: -15px; bottom: 3px; }
+    .cat-speech { max-width: 130px; font-size: 0.7rem; padding: 7px 10px; margin-bottom: 4px; }
+
+    .moon { width: 56px; height: 56px; top: 24px; right: 24px; }
+    .santa { width: 170px; height: 46px; }
+    .click-counter { top: 50px; left: 10px; font-size: 0.75rem; padding: 4px 10px; }
     .calendar { grid-template-columns: repeat(7, 1fr); gap: 5px; }
     .cal-cell { font-size: 0.7rem; }
-    .family-btn { font-size: 0.85rem; padding: 0.5rem 1rem; }
+    .family-btn { font-size: 0.82rem; padding: 0.5rem 0.9rem; }
+    .snowman { margin-top: 160px; }
+    h1 { font-size: clamp(1.6rem, 8vw, 2.6rem); }
+    .subtitle { font-size: 0.95rem; }
   }
 </style>
 </head>
 <body>
-  <!-- ФОН: звёзды, луна, Санта -->
   <div class="stars" id="stars"></div>
   <div class="moon"></div>
   <div class="santa">
@@ -661,18 +728,15 @@
     </svg>
   </div>
 
-  <!-- ГИРЛЯНДА -->
   <div class="garland">
     <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
     <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
   </div>
 
-  <!-- СЧЁТЧИК КЛИКОВ -->
   <div class="click-counter" id="clickCounter">Кликов: 0</div>
 
   <div class="content">
 
-    <!-- СЕКЦИЯ 1: ГЛАВНАЯ + ЁЛКА + ОТСЧЁТ -->
     <section id="sec-main">
       <h1>🎄 С Новым Годом! 🎄</h1>
       <p class="subtitle">Пусть этот год принесёт счастье, удачу и много поводов для радости!</p>
@@ -712,7 +776,6 @@
       </div>
     </section>
 
-    <!-- СЕКЦИЯ 2: СНЕГОВИК -->
     <section id="sec-snowman">
       <h2 style="font-size: clamp(1.5rem,5vw,3rem); text-align:center; color:#ffd700;">⛄ Снеговик-почтовик</h2>
       <p class="subtitle">Нажми на снеговика — он передаст привет!</p>
@@ -730,7 +793,6 @@
       </div>
     </section>
 
-    <!-- СЕКЦИЯ 3: КАЛЕНДАРЬ -->
     <section id="sec-calendar">
       <h2 style="font-size: clamp(1.5rem,5vw,3rem); text-align:center; color:#ffd700;">📅 Календарь пожеланий</h2>
       <p class="subtitle">Нажимай на окошки — открывай пожелания!</p>
@@ -738,7 +800,6 @@
       <div class="cal-wish" id="calWish"></div>
     </section>
 
-    <!-- СЕКЦИЯ 4: ПОЛЕ ЖЕЛАНИЙ -->
     <section id="sec-wish">
       <h2 style="font-size: clamp(1.5rem,5vw,3rem); text-align:center; color:#ffd700;">✨ Загадай желание</h2>
       <p class="subtitle">Напиши желание — оно улетит в небо!</p>
@@ -751,7 +812,6 @@
 
   </div>
 
-  <!-- ПАНДА (с шапкой Деда Мороза) -->
   <div class="panda-wrapper" onclick="pandaTalk()">
     <div class="speech-bubble" id="bubble">Нажми на меня! 🐼</div>
     <div class="panda" id="pandaEl">
@@ -780,7 +840,6 @@
     </div>
   </div>
 
-  <!-- ПОПУГАЙ ПАША НА ВЕТКЕ (с шарфом на грудке, снегом, рябиной) -->
   <div class="parrot-wrapper" onclick="parrotTalk()">
     <div class="parrot-speech" id="parrotBubble">Паша тут! 🦜</div>
     <div class="parrot-scene">
@@ -813,7 +872,6 @@
     </div>
   </div>
 
-  <!-- КОТ КУЗЯ (глаза на месте) -->
   <div class="cat-wrapper" onclick="catTalk()">
     <div class="cat-speech" id="catBubble">Кузя тут! 🐱</div>
     <div class="cat">
